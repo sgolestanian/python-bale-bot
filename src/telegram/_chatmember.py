@@ -619,7 +619,7 @@ class ChatMemberRestricted(ChatMember):
         can_send_videos: bool,
         can_send_video_notes: bool,
         can_send_voice_notes: bool,
-        can_edit_tag: bool,
+        can_edit_tag: bool = False,
         tag: str | None = None,
         *,
         api_kwargs: JSONDict | None = None,
