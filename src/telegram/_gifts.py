@@ -501,7 +501,7 @@ class AcceptedGiftTypes(TelegramObject):
         limited_gifts: bool,
         unique_gifts: bool,
         premium_subscription: bool,
-        gifts_from_channels: bool,
+        gifts_from_channels: bool = False,
         *,
         api_kwargs: JSONDict | None = None,
     ):
